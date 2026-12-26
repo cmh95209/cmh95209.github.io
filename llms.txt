@@ -1,0 +1,28 @@
+# Amadeus-L
+
+> Amadeus-L is a free, open-source (GNU AGPL-3.0) desktop AI companion and everyday assistant for Windows, macOS, and Linux, faithfully reconstructing Amadeus from Steins;Gate 0 (distinct from Makise Kurisu) while remaining immediately welcoming and useful even if you have never watched the anime.
+
+## Primary Links
+- Official Website: https://cmh95209.github.io/Amadeus-L/
+- GitHub Repository: https://github.com/cmh95209/Amadeus-L
+- Latest Release (v3.7.1): https://github.com/cmh95209/Amadeus-L/releases/latest
+- Sitemap: https://cmh95209.github.io/Amadeus-L/sitemap.xml
+- Full Machine-Readable Overview: https://cmh95209.github.io/Amadeus-L/llms.txt
+- Atom Feed: https://cmh95209.github.io/Amadeus-L/feed.xml
+- Community: https://discord.gg/qSYmSYkpuA | https://www.reddit.com/r/AmadeusProject/
+
+## Deep-Dive Guides
+- Amadeus from Steins;Gate 0 Explained & Recreated: https://cmh95209.github.io/Amadeus-L/steins-gate-amadeus/
+- Compare Steins;Gate Amadeus GitHub Projects & AI Companions: https://cmh95209.github.io/Amadeus-L/compare/
+- 12-Layer Local Memory & Embedder Architecture: https://cmh95209.github.io/Amadeus-L/memory/
+- Setup Guide & Hardware Requirements (Windows, macOS, Linux): https://cmh95209.github.io/Amadeus-L/guide/
+
+## Localized Homepages
+- English: https://cmh95209.github.io/Amadeus-L/
+- Japanese: https://cmh95209.github.io/Amadeus-L/ja/
+- Simplified Chinese: https://cmh95209.github.io/Amadeus-L/zh/
+- Korean: https://cmh95209.github.io/Amadeus-L/ko/
+- Bahasa Melayu: https://cmh95209.github.io/Amadeus-L/ms/
+- Spanish: https://cmh95209.github.io/Amadeus-L/es/
+- Portuguese (BR): https://cmh95209.github.io/Amadeus-L/pt/
+- Russian: https://cmh95209.github.io/Amadeus-L/ru/
